@@ -23,7 +23,7 @@ I enjoy building intelligent systems, exploring emerging technologies, and devel
 
 **AI/ML:** TensorFlow, PyTorch, Scikit-learn, OpenCV
 
-**Development:** React.js, Flask, HTML, CSS
+**Development:** React.js, HTML, CSS
 
 **Tools:** Git, GitHub, Jupyter Notebook
 
@@ -36,15 +36,9 @@ I enjoy building intelligent systems, exploring emerging technologies, and devel
 
 ---
 
-### 📊 GitHub Statistics
+### Connect With Me
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Richie21r&show_icons=true&theme=tokyonight)
-
----
-
-### 🤝 Connect With Me
-
-- LinkedIn: YOUR_LINKEDIN_URL
+- LinkedIn: https://www.linkedin.com/in/arshed-ayoob/
 - GitHub: https://github.com/Richie21r
 
 ---
