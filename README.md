@@ -1,7 +1,4 @@
 # ArshedAyoob
-Personal GitHub profile and developer portfolio
-
-
 ### AI/ML Engineer | Computer Vision | Robotics
 
 Hi,
