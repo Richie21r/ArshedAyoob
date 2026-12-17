@@ -1,4 +1,4 @@
-# ArshedAyoob
+# Arshed Ayoob
 ### AI/ML Engineer | Computer Vision | Robotics
 
 Hi,
